@@ -1,0 +1,17 @@
+template:
+  name: local_tui_app_template
+  package_name: app
+  intended_use: github_template_repository
+
+architecture:
+  style: local-first modular monolith
+  ui: textual_tui
+  database: sqlite
+  reporting: deterministic_markdown
+
+principles:
+  - no_instance_generation_script
+  - local_first
+  - deterministic_exports
+  - explicit_boundaries
+  - simple_manual_customization

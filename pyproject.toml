@@ -1,0 +1,22 @@
+[project]
+name = "local-tui-app-template"
+version = "0.1.0"
+description = "Template for local-first modular TUI applications"
+requires-python = ">=3.11"
+dependencies = [
+  "textual>=0.80.0",
+  "pydantic>=2.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.5.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
